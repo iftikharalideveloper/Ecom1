@@ -1,0 +1,21 @@
+.navbar {
+    background-color: transparent !important;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px, rgba(0, 0, 0, 0.3) 0px 18px 36px -18px;
+   backdrop-filter: blur(5px);
+   z-index: 1000;
+}
+.nav-item .nav-link {
+    transition: 0.5s ease-in-out all;
+}
+.nav-item .nav-link:hover {
+    transform: translateY(-5px);
+    font-weight: bold;
+    text-decoration: underline;
+    text-decoration-color: rgb(124, 7, 71);
+}
+.nav-item .nav-link {
+  
+}
+.navbar-brand {
+    
+}

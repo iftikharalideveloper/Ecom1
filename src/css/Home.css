@@ -1,0 +1,168 @@
+/* Banner */
+.banner-container {
+  height: 80vh;
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.banner-content {
+  height: 75vh;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.banner-image {
+  height: 75vh;
+  width: 50%;
+}
+.btn-banner {
+  background-color: black;
+  color: white;
+  padding: 10px 40px;
+  margin-right: 10px;
+  transition: 0.2s ease-in-out all;
+}
+.btn-banner:hover {
+  background-color: rgb(29, 27, 27);
+  font-weight: bold;
+  color: white;
+}
+
+/* Horizontal scroll for cards */
+.scroll-container {
+  position: relative; /* for arrows positioning */
+  margin-top: 30px;
+}
+.card-scroll-wrapper {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding-bottom: 20px;
+  scroll-behavior: smooth;
+}
+.card-scroll-wrapper::-webkit-scrollbar {
+  height: 8px;
+}
+.card-scroll-wrapper::-webkit-scrollbar-track {
+  background: #f1f1f1; 
+  border-radius: 10px;
+}
+.card-scroll-wrapper::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+.card-scroll-wrapper::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Arrow buttons */
+.scroll-btn {
+  position: absolute;
+  top: 35%;
+  background-color: rgba(0,0,0,0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  z-index: 10;
+  border-radius: 50%;
+  font-size: 20px;
+  font-weight: bold;
+  transition: 0.2s ease-in-out;
+}
+.scroll-btn:hover {
+  background-color: black;
+  transform: scale(1.1);
+}
+.scroll-btn.left { left: 0; }
+.scroll-btn.right { right: 0; }
+
+/* Card styling */
+.colCard {
+  flex: 0 0 auto; /* Fixed width in scroll */
+  width: 300px;
+  background-color: whitesmoke;
+}
+.card {
+  box-shadow: rgba(39, 39, 110, 0.25) 0px 50px 100px -20px, rgba(90, 4, 4, 0.3) 0px 30px 60px -30px;
+  width: 100%;
+  text-align: left;
+  height: 100%;
+  position: relative;
+}
+.card .child {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.372);
+  backdrop-filter: blur(2px);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 50px;
+  top: 13px;
+  left: 13px;
+  box-shadow: sandybrown 1px 1px 0px 0px;
+}
+.card img {
+  background-size: cover;
+  height: 65%;
+}
+
+/* Feature section */
+.feature-section {
+  height: 80vh;
+  padding: 10px;
+}
+.feature-sub-section {
+  height: 70vh;
+  background-image: url('../newyear.avif');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border-radius: 10px;
+  box-shadow: rgba(39, 39, 110, 0.25) 0px 50px 100px -20px, rgba(90, 4, 4, 0.3) 0px 30px 60px -30px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+.feature-sub-section h2 {
+  color: white;
+}
+
+/* Newsletter */
+.news-letter-section {
+  height: 50vh;
+  border-radius: 7px;
+  padding: 30px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.news-letter-section h1 {
+  font-weight: 600;
+  margin-bottom: -5px;
+}
+.news-letter-section input {
+  padding: 10px;
+  margin-right: 10px;
+  border: 3px solid black;
+  border-radius: 8px;
+}
+.news-letter-section input:focus {
+  outline: none !important;
+  background-color: rgb(231, 230, 230) !important;
+}
+.news-letter-section a {
+  background-color: black;
+  padding: 11px;
+  color: white;
+  transition: 0.3s ease-in-out all;
+}
+.news-letter-section a:hover {
+  background-color: rgb(21, 21, 21);
+  border: 5px solid white !important;
+  color: white;
+  transform: translateY(-2px);
+  border-radius: 10px;
+}
